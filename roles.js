@@ -13,19 +13,4 @@
    ============================================================ */
 
 window.PEAKHIRE_ROLES = [
-  {
-    title: "Customer Support Agent (Arabic/English)",
-    tags:  "Remote, Call center, Full-time",
-    about: ""
-  },
-  {
-    title: "Sales Representative (Inbound/Outbound)",
-    tags:  "Remote, Call center, Full-time",
-    about: ""
-  },
-  {
-    title: "Virtual Assistant",
-    tags:  "Remote, Admin, Full-time",
-    about: ""
-  },
 ];
